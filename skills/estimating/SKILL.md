@@ -78,7 +78,7 @@ Re-run the skill with a different stance rather than editing an existing output 
    - Raise any blocking unknown or client question in `Pitanja`.
 4. Emit a CSV with the **exact original header row** (column order must not change), all input columns populated, and the five formula columns left empty. Save to `estimates/<DATE>-<stance>.csv`.
 5. Write `estimates/<DATE>-<stance>-rationale.md` covering: the method chosen, the stance and why, per-capability reasoning for significant estimate decisions, and a consolidated list of all client questions from the `Pitanja` column.
-6. Append a `## Change History` entry to `_status.md` recording the estimation run, date, stance, and output file path.
+6. The rationale doc (`estimates/<DATE>-<stance>-rationale.md`) is the durable record of the estimation run, documenting method, stance, date, and reasoning. Do not append to `_status.md`; the `drift` skill handles engagement dashboard updates.
 
 ## Hard rules
 

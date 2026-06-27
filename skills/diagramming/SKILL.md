@@ -69,5 +69,7 @@ sequenceDiagram
 And a `## Change History` entry appended to `architecture.md`:
 
 ```
-- 2026-06-27 — Added login-sequence diagram (source: inbox/2026-06-27-requirements.md)
+### 2026-06-27
+Source: architecture.md (or inbox/<DATE>-<topic> as applicable)
+Summary: Added login-sequence diagram
 ```
