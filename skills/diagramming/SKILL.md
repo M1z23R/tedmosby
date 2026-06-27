@@ -37,7 +37,7 @@ Whenever `architecture.md` or another doc is updated by any skill, check whether
 
 ## Mermaid conventions
 
-- **Titles:** always include a `---\ntitle: ...\n---` front block for clarity (supported in Mermaid v10+). If the target renderer does not support it, use a comment `%% Title: ...` at the top instead.
+- **Titles:** use the diagram-type's native title syntax as the primary form (e.g., `title` keyword inside `sequenceDiagram`, flowchart `---\ntitle: ...\n---` front block, etc.). Diagram renderers vary in their support for front blocks; native syntax is most portable.
 - **Node labels:** keep them short (3–5 words). Put detail in comments or prose, not in node labels.
 - **One concern per diagram:** a diagram that tries to show everything shows nothing. Split complex subjects into two focused diagrams rather than one cluttered one.
 - **Layout direction:** `flowchart TD` (top-down) for context and container views; `flowchart LR` (left-to-right) for pipelines and data flows.

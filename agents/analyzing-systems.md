@@ -52,10 +52,10 @@ A list of external libraries and services, with version ranges where available a
 
 A table of risks and debt items:
 
-| Item | Impact | Likelihood | Location (`path:line`) | Notes |
+| Risk | Impact | Likelihood | Mitigation | Source |
 |---|---|---|---|---|
 
-Each row maps directly to a row in the engagement `risks.md`.
+Each row maps directly to a row in the engagement `risks.md`. The **Source** column holds the `path:line` location of the risk; **Mitigation** holds a brief suggested mitigation or "needs investigation" when unknown.
 
 ### Open questions
 
