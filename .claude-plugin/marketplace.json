@@ -1,0 +1,20 @@
+{
+  "name": "tedmosby-dev",
+  "description": "Development marketplace for the tedmosby architect toolkit",
+  "owner": {
+    "name": "Dimitrije Randjelovic",
+    "email": "dimitrijerandjelovic@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "tedmosby",
+      "description": "The architect's toolkit: requirements, transcripts, system analysis, estimation, diagramming, and drift.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Dimitrije Randjelovic",
+        "email": "dimitrijerandjelovic@gmail.com"
+      }
+    }
+  ]
+}
