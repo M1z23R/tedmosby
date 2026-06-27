@@ -27,7 +27,7 @@ Before writing decisions to `decisions.md`, confirm any that read as ambiguous o
 - "At line 34 Alice says 'let's go with PostgreSQL' and Bob doesn't object — record this as a decision or leave it open?"
 - "The deadline 'before end of quarter' was mentioned but not agreed on — treat as a constraint or an open question?"
 
-**"Just decide" escape hatch:** if the user says "just decide" (or equivalent), proceed on best judgment and record each disputed classification as an assumption in `decisions.md` with the label `[assumed — user deferred]`.
+**"Just decide" escape hatch:** if the user says "just decide" (or equivalent), proceed on best judgment and record each disputed classification as a labeled assumption in the most relevant workspace doc — `decisions.md` for decision-classification disputes, `open-questions.md` otherwise — with the label `[assumed — user deferred]`.
 
 ## Output
 
@@ -40,6 +40,8 @@ Write to these workspace docs and append a dated `## Change History` entry to ea
   **Decision:** <What was decided>
   **Consequences:** <What this implies going forward>
   ```
+- **Action items** — append to `decisions.md` under a dedicated `## Action items` block, one per line with owner, what, and deadline if stated. Include in the dated Change History entry.
+- **Constraints** — record each constraint in `decisions.md` as supporting context for the related decision, and flag them to the user: "These constraints are inputs for `estimating` and `drift` skills — reference `decisions.md` when using those skills."
 - **`open-questions.md`** — add a row for each unresolved question or ambiguous statement, with the speaker as the "Who can answer" hint if they were the one asking.
 - **Requirement-affecting facts** — do not write these to `requirements.md` directly. Flag them to the user with a clear note: "These facts affect requirements — route them to `analyzing-requirements` to update `requirements.md` with the proper fact/assumption split."
 
