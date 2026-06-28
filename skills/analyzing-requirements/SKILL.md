@@ -21,6 +21,8 @@ This skill turns messy, incomplete, or contradictory requirements into a structu
 
 5. **Derive acceptance criteria.** For each identifiable capability write one or more testable acceptance criteria under `## Acceptance criteria` in `requirements.md`. Criteria must be falsifiable ("the system shall…", "when X then Y").
 
+6. **Capture domain terms.** Whenever a domain term is defined, disambiguated, or used in a project-specific sense, add or update its row in `glossary.md`. Recording terms here as they surface is the cheapest way to kill ambiguity early.
+
 ## Always ask
 
 Interrogate ambiguities **one at a time** before writing any output. Do not bundle multiple questions in one message — the user needs space to think through each one. Typical question types:
@@ -38,6 +40,7 @@ Write to these workspace docs, then append a dated `## Change History` entry to 
 - **`requirements.md`** — populate `## Confirmed facts`, `## Assumptions`, and `## Acceptance criteria`.
 - **`open-questions.md`** — add a row for every ambiguity that could not be resolved.
 - **`risks.md`** — add a row for every identified risk.
+- **`glossary.md`** — add or update a row for each domain term defined or disambiguated.
 
 Change History entry format (append to the bottom of the relevant `## Change History` section):
 

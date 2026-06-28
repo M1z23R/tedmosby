@@ -44,6 +44,7 @@ Write to these workspace docs and append a dated `## Change History` entry to ea
 - **Constraints** — record each constraint in `decisions.md` as supporting context for the related decision, and flag them to the user: "These constraints are inputs for `estimating` and `drift` skills — reference `decisions.md` when using those skills."
 - **`open-questions.md`** — add a row for each unresolved question or ambiguous statement, with the speaker as the "Who can answer" hint if they were the one asking.
 - **Requirement-affecting facts** — do not write these to `requirements.md` directly. Flag them to the user with a clear note: "These facts affect requirements — route them to `analyzing-requirements` to update `requirements.md` with the proper fact/assumption split."
+- **`glossary.md`** — add or update a row for any domain term the conversation defines or disambiguates, so jargon is captured as it surfaces.
 
 Change History entry format (append to the bottom of the relevant `## Change History` section):
 
